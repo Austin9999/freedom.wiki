@@ -2,11 +2,11 @@
 
 天安门“自焚”真相——四分钟视频：电视人揭央视“自焚案”报导源自政法委
 
-[在线观看](https://d1.freessr1.xyz/freedom/truth1.mp4)
+[在线观看及下载](https://d1.freessr1.xyz/freedom/truth1.mp4)
 
 **法轮大法功法介绍**
 
-[在线观看](https://d1.freessr1.xyz/freedom/truth2.mp4) [在线观看（超清）](https://d1.freessr1.xyz/freedom/truth3.mp4)
+[在线观看及下载](https://d1.freessr1.xyz/freedom/truth2.mp4) [超清观看及下载](https://d1.freessr1.xyz/freedom/truth3.mp4)
 
 **翻墙软件下载**
 
