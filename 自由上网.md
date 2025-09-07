@@ -1,4 +1,4 @@
-**2025年9月6日更新。**
+**2025年9月7日更新。**
 
 ***
 
@@ -94,11 +94,14 @@
 |-------------------|--------------------------------------|
 | 动态网           | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/dtw.html)  |
 | 干净世界         | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html)   | 
-| 阿波罗新闻网     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/abo.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/abo.html)   |
+| 阿波罗新闻网1     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/abo.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/abo.html)   |
+| 阿波罗新闻网2     | [https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cab.html](https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cab.html)   |
 | 禁闻网           | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/jw.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/jw.html)   |
-| 新唐人电视台     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ntd.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ntd.html)  |
+| 新唐人电视台1     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ntd.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ntd.html)  |
+| 新唐人电视台2     | [https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cnd.html](https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cnd.html)  |
 | 希望之声         | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/soh.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/soh.html)   |
-| 大纪元新闻网     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/djy.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/djy.html) |
+| 大纪元新闻网1     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/djy.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/djy.html) |
+| 大纪元新闻网2     | [https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cet.html](https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cet.html) |
 | 看中国新闻网     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/kzg.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/kzg.html)   |
 | 自由亚洲电台     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/rfa.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/rfa.html)  |
 | 三退保平安（化名也可以） | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/st.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/st.html)   |
