@@ -1,4 +1,4 @@
-**2025年9月8日更新。**
+**2025年9月11日更新。**
 
 ***
 
@@ -95,6 +95,7 @@
 | 动态网           | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/dtw.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/dtw.html)  |
 | 干净世界         | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/gj.html)   | 
 | 禁闻网         | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/jw.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/jw.html)   | 
+| 希望之声         | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/soh.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/soh.html)   | 
 | 阿波罗新闻网     | [https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cab.html](https://s3.dualstack.us-west-1.amazonaws.com/tc-vn/cab.html)   |
 | 人民报         | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/rmb.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/rmb.html)   | 
 | 新唐人电视台     | [https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ntd.html](https://s3.dualstack.us-west-2.amazonaws.com/zhifan2/ntd.html)  |
