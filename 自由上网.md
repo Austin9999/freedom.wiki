@@ -44,6 +44,10 @@
 
 - [关于台湾的5大真相](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
+- [江泽民留下的黑金帝国！闷声30年发了多大财？](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+
+- [中国第一家族邓小平的后人有多富？](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
+
 - [历史真相系列纪录片《九评》](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
 
 - [章天亮博士谈另类避疫方法](https://s3.dualstack.us-east-1.amazonaws.com/zhifan/zx.html)
